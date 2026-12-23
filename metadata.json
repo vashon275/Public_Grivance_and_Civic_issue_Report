@@ -1,0 +1,6 @@
+{
+  "name": "CivicConnect",
+  "description": "Public grievance and civic issue reporting platform with role-based workflows, interactive mapping, and AI-assisted complaint triage.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
